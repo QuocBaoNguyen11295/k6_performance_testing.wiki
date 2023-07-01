@@ -3,7 +3,7 @@ Welcome to the k6_performance_testing wiki!
 ### Structure of the script
 `
 <Project name>
-- helper
+helper
 requests.js (Contain all common functions. It will help us to maintain the functionality if there are some changes in requests)
 test_scripts (Contain all scenarios of performance testing)
 load_test.js (Call the functions which are defined in requests.js and define the VUs, duration for load test) 
