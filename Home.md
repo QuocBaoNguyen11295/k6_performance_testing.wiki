@@ -9,6 +9,6 @@ Welcome to the k6_performance_testing wiki!
 `
 ### Setup in Github Actions
 
-Secrets variables: see in Settings, there is an API Token taken from K6 Cloud
-CI/CD for this one will export the html reporter after all the pipeline running completely
+* Secrets variables: see in Settings, there is an API Token taken from K6 Cloud
+* CI/CD for this one will export the html reporter after all the pipeline running completely
 `
